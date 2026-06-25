@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCU-SYSTEM | Calcula las notas de tu ciclo academico</title>
+    <link rel="stylesheet" href="/CSS/style-calculoNotas.css">
+    <link rel="shortcut icon" href="/JS/ejerciciosGraficos/02-sistemaCalculoNotas/assets/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <br>
+    <h1>CALCU-SYSTEM</h1>
+    <h2>
+        Sistema con la finalidad de realizar el calculo de las notas de un alumno <br>
+        especifico teniendo en cuenta 3 periodos del ciclo academico.
+    </h2>
+
+    <!--Creacion de campos, colocando Id's a utilizar en el JS-->
+    <p>Primer periodo:</p>
+    <input type="text" name="" id="lab1" placeholder="Laboraotio 1">
+    <input type="text" name="" id="par1" placeholder="Parcial 1">
+    <br>
+    <p>Segundo periodo:</p>
+    <input type="text" name="" id="lab2" placeholder="Laboratorio 2">
+    <input type="text" name="" id="par2" placeholder="Parcial 2">
+    <br>
+    <p>Tercer periodo:</p>
+    <input type="text" name="" id="lab3" placeholder="Laboraotio 3">
+    <input type="text" name="" id="par3" placeholder="Parcial 3">
+
+    <!--botones-->
+    <br><br>
+    <input type="button" value="Calcular Promedio" id="calcular" class="btn-calcular">
+    <input type="button" value="Limpiar Campos" id="limpiar" class="btn-limpiar">
+
+    <!--Texto de promedio y mensaje de retribucion de acuerdo al promedio-->
+    <br><br>
+    <p id="promedio">Promedio:</p>
+    <h3 id="retribucion"></h3>
+
+    <script src="/JS/main-calculoNotas.js" defer></script>
+</body>
+</html>
