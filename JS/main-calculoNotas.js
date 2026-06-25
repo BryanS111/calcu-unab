@@ -81,4 +81,6 @@ function limpiarCampos (){
     txtPar1.value = ""
     txtPar2.value = ""
     txtPar3.value = ""
+    h3Retribucion.innerText = ""
+    pPromedio.innerText = "Promedio:"
 }
